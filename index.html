@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For you ♥</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Title screen (the first click also unlocks the typing sound) -->
+  <main id="title">
+    <div class="soul big bob"></div>
+    <h1 id="titleName"></h1>
+    <p class="blink">Press ENTER or tap to begin</p>
+  </main>
+
+  <!-- Battle screen -->
+  <main id="game" hidden>
+    <section id="enemy">
+      <div class="soul big bob"></div>
+    </section>
+
+    <section id="box" aria-live="polite">
+      <p id="text"></p>
+      <div id="sub" hidden></div>
+      <canvas id="arena" width="240" height="120" hidden></canvas>
+    </section>
+
+    <section id="stats">
+      <span id="herName"></span>
+      <span>LV 99</span>
+      <span class="hpWrap"><span>HP</span><span class="hp"><i></i></span></span>
+      <span id="hpNum">99 / 99</span>
+    </section>
+
+    <nav id="menu" class="locked">
+      <button class="menuBtn" data-cat="FIGHT">FIGHT</button>
+      <button class="menuBtn" data-cat="ACT">ACT</button>
+      <button class="menuBtn" data-cat="ITEM">ITEM</button>
+      <button class="menuBtn" data-cat="MERCY">MERCY</button>
+    </nav>
+  </main>
+
+  <!-- Final "save point" screen -->
+  <div id="end" hidden>
+    <div class="saveBox">
+      <div class="saveRow"><span id="endName"></span><span>LV 99</span><span>LOVE ∞</span></div>
+      <p id="endText">Your heart is filled with determination.</p>
+      <div class="saveRow">
+        <button id="saveBtn" class="opt sel">Save</button>
+        <button id="replayBtn" class="opt">Replay</button>
+      </div>
+    </div>
+  </div>
+
+  <button id="muteBtn" hidden aria-label="Toggle music">MUSIC: ON</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
